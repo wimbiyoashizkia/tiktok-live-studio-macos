@@ -1,0 +1,7 @@
+target/
+macos/Libraries/*.a
+DerivedData/
+build/
+.DS_Store
+*.xcuserstate
+xcuserdata/
