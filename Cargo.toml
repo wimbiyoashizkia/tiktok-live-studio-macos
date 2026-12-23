@@ -1,0 +1,10 @@
+[package]
+name = "tiktok-live-studio-core"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "tiktok_live_studio_core"
+crate-type = ["staticlib", "cdylib"]
+
+[dependencies]
